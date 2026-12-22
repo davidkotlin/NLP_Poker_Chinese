@@ -4,6 +4,7 @@ import warnings
 import numpy as np
 from rapidfuzz import fuzz
 from core.reranker import RerankStrategy
+from core.generator import build_context
 
 # 關閉 sklearn 煩人的版本警告
 # 可能遇到
@@ -165,7 +166,7 @@ if __name__ == "__main__":
                 continue
         
             results = engine.search(user_query)
-            
+            '''
             if not results:
                 print("抱歉，知識庫中找不到高度相關的文章。")
             else:
@@ -188,7 +189,7 @@ if __name__ == "__main__":
                     # print(f"📝 內容: {content_preview}...\n")
                     print(f"📝 內容:\n{full_content}")
                     print("-" * 60)
-                
+            '''        
     except FileNotFoundError as e:
         print(f"\n系統啟動失敗：{e}")
         print("請確認您是否已經先執行過 formal_train_model.py 並且產生了 models 資料夾！")
