@@ -2,9 +2,7 @@ import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 import warnings
 import numpy as np
-from rapidfuzz import fuzz
 from core.reranker import RerankStrategy
-from core.generator import build_context
 
 # 關閉 sklearn 煩人的版本警告
 # 可能遇到

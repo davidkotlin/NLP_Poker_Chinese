@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# 機密與虛擬環境：不進 git
+.env
+.venv/
